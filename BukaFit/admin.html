@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BukaFit Admin | Заявки</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <main class="admin-shell">
+    <section class="login-view" id="loginView">
+      <form class="login-card" id="loginForm">
+        <span class="panel-kicker">BukaFit Admin</span>
+        <h1>Вход в панель заявок</h1>
+        <p>Демо-панель для просмотра заявок, которые отправлены с сайта в этом браузере.</p>
+        <label>
+          <span>PIN-код</span>
+          <input type="password" id="adminPin" placeholder="Введите PIN" autocomplete="current-password" required>
+        </label>
+        <button class="admin-button primary" type="submit">Войти</button>
+        <small>Демо PIN: <strong>2026</strong>. Для реального бизнеса нужен backend-доступ.</small>
+        <p class="login-error" id="loginError" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="dashboard is-hidden" id="dashboard">
+      <header class="admin-header">
+        <div>
+          <a class="back-link" href="index.html">← На сайт</a>
+          <span class="panel-kicker">BukaFit CRM</span>
+          <h1>Админ-панель заявок</h1>
+          <p>Локальная база заявок из форм сайта: онлайн-запись и обратная связь.</p>
+        </div>
+        <div class="header-actions">
+          <button class="admin-button ghost" id="demoRequestBtn" type="button">Добавить демо</button>
+          <button class="admin-button ghost" id="exportBtn" type="button">Экспорт CSV</button>
+          <button class="admin-button danger" id="clearBtn" type="button">Очистить</button>
+          <button class="admin-button" id="logoutBtn" type="button">Выйти</button>
+        </div>
+      </header>
+
+      <section class="stats-grid" aria-label="Статистика заявок">
+        <article class="stat-card">
+          <span>Всего</span>
+          <strong id="totalCount">0</strong>
+        </article>
+        <article class="stat-card">
+          <span>Новые</span>
+          <strong id="newCount">0</strong>
+        </article>
+        <article class="stat-card">
+          <span>В работе</span>
+          <strong id="contactedCount">0</strong>
+        </article>
+        <article class="stat-card">
+          <span>Сегодня</span>
+          <strong id="todayCount">0</strong>
+        </article>
+      </section>
+
+      <section class="toolbar">
+        <label class="search-field">
+          <span>Поиск</span>
+          <input id="searchInput" type="search" placeholder="Имя, телефон, email, цель">
+        </label>
+        <label>
+          <span>Тип</span>
+          <select id="typeFilter">
+            <option value="all">Все формы</option>
+            <option value="Онлайн-запись">Онлайн-запись</option>
+            <option value="Обратная связь">Обратная связь</option>
+          </select>
+        </label>
+        <label>
+          <span>Статус</span>
+          <select id="statusFilter">
+            <option value="all">Все статусы</option>
+            <option value="new">Новые</option>
+            <option value="contacted">Связались</option>
+            <option value="trial">Записан</option>
+            <option value="closed">Закрытые</option>
+            <option value="archived">Архив</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="admin-grid">
+        <div class="requests-panel">
+          <div class="panel-heading">
+            <h2>Список заявок</h2>
+            <span id="visibleCount">0 показано</span>
+          </div>
+
+          <div class="table-wrap">
+            <table class="requests-table">
+              <thead>
+                <tr>
+                  <th>Дата</th>
+                  <th>Клиент</th>
+                  <th>Контакт</th>
+                  <th>Тип</th>
+                  <th>Статус</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="requestsBody"></tbody>
+            </table>
+          </div>
+
+          <div class="empty-state is-hidden" id="emptyState">
+            <h3>Заявок пока нет</h3>
+            <p>Отправьте форму на сайте или нажмите «Добавить демо», чтобы проверить интерфейс.</p>
+          </div>
+        </div>
+
+        <aside class="details-panel" id="detailsPanel">
+          <div class="details-empty" id="detailsEmpty">
+            <span class="panel-kicker">Детали</span>
+            <h2>Выберите заявку</h2>
+            <p>Здесь появятся контакты, цель, сообщение и статус отправки email.</p>
+          </div>
+
+          <div class="details-content is-hidden" id="detailsContent">
+            <div class="details-top">
+              <span class="status-pill" id="detailsStatus">Новая</span>
+              <span id="detailsDelivery">Email: pending</span>
+            </div>
+            <h2 id="detailsName">Клиент</h2>
+            <p id="detailsMeta">Дата и тип формы</p>
+
+            <div class="detail-list">
+              <div>
+                <span>Телефон</span>
+                <strong id="detailsPhone">-</strong>
+              </div>
+              <div>
+                <span>Email</span>
+                <strong id="detailsEmail">-</strong>
+              </div>
+              <div>
+                <span>Цель</span>
+                <strong id="detailsGoal">-</strong>
+              </div>
+              <div>
+                <span>Время</span>
+                <strong id="detailsTime">-</strong>
+              </div>
+            </div>
+
+            <div class="message-box">
+              <span>Сообщение</span>
+              <p id="detailsMessage">-</p>
+            </div>
+
+            <label class="status-control">
+              <span>Изменить статус</span>
+              <select id="detailsStatusSelect">
+                <option value="new">Новая</option>
+                <option value="contacted">Связались</option>
+                <option value="trial">Записан на пробную</option>
+                <option value="closed">Закрыта</option>
+                <option value="archived">Архив</option>
+              </select>
+            </label>
+
+            <div class="details-actions">
+              <a class="admin-button primary" id="callLink" href="#">Позвонить</a>
+              <a class="admin-button ghost" id="emailLink" href="#">Email</a>
+              <button class="admin-button danger" id="deleteRequestBtn" type="button">Удалить</button>
+            </div>
+          </div>
+        </aside>
+      </section>
+    </section>
+  </main>
+
+  <div class="toast" id="adminToast" aria-live="polite"></div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

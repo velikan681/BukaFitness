@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BukaFit | Фитнес-клуб нового ритма</title>
+  <meta
+    name="description"
+    content="BukaFit — современный фитнес-клуб с персональными тренировками, групповыми программами, премиальным сервисом и онлайн-записью."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-core">
+      <span class="loader-mark">BF</span>
+      <strong>BukaFit</strong>
+      <small>loading energy</small>
+    </div>
+  </div>
+
+  <div class="site-bg" aria-hidden="true">
+    <span class="glow glow-1"></span>
+    <span class="glow glow-2"></span>
+    <span class="grid"></span>
+  </div>
+
+  <header class="header" id="top">
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="#hero" aria-label="BukaFit">
+          <span class="brand-mark">BF</span>
+          <span class="brand-text">
+            <strong>BukaFit</strong>
+            <small>fitness club</small>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-panel">
+          <ul class="nav-links">
+            <li><a href="#about">О клубе</a></li>
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#trainers">Тренеры</a></li>
+            <li><a href="#gallery">Галерея</a></li>
+            <li><a href="#plans">Абонементы</a></li>
+            <li><a href="#schedule">Расписание</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+          <a class="button button-primary nav-cta" href="#booking">Записаться</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero">
+      <div class="container hero-layout">
+        <div class="hero-copy" data-reveal>
+          <span class="eyebrow">Твоя энергия. Твой ритм. Твой результат.</span>
+          <h1>Фитнес-клуб, где дисциплина встречается со стилем.</h1>
+          <p class="hero-text">
+            Пространство для силы, выносливости и уверенности в себе. Персональный подход, мощные
+            групповые тренировки и атмосфера, в которую хочется возвращаться.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#booking">Записаться на пробную</a>
+            <a class="button button-secondary" href="#plans">Смотреть абонементы</a>
+          </div>
+          <ul class="hero-benefits">
+            <li>Современный зал и функциональные зоны</li>
+            <li>Тренеры с сертификацией и реальным опытом</li>
+            <li>Гибкое расписание с утра до позднего вечера</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <div class="hero-card hero-card-main">
+            <span class="card-kicker">BukaFit Training System</span>
+            <h2>Стартуй сильнее уже на этой неделе</h2>
+            <p>
+              Выбирай направления: силовые тренировки, функциональный тренинг, йога, растяжка,
+              indoor cycle и авторские программы для рельефа и выносливости.
+            </p>
+          </div>
+
+          <div class="hero-stats">
+            <article class="stat-card">
+              <strong>1500+</strong>
+              <span>активных резидентов клуба</span>
+            </article>
+            <article class="stat-card accent">
+              <strong>12</strong>
+              <span>направлений тренировок</span>
+            </article>
+            <article class="stat-card">
+              <strong>7/7</strong>
+              <span>клуб открыт каждый день</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-about" id="about">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">О фитнес-клубе</span>
+          <h2>Профессиональный фитнес для людей, которые ценят результат и комфорт.</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-story card" data-reveal>
+            <p class="lead">
+              BukaFit — это не просто тренажерный зал. Это спортивная экосистема с продуманным
+              сервисом, экспертной командой и сильным визуальным характером.
+            </p>
+            <p>
+              Мы создали клуб для тех, кто хочет тренироваться осознанно: с понятным планом,
+              поддержкой специалистов и современным оборудованием. Здесь удобно начинать с нуля,
+              выходить на новый уровень и удерживать форму в долгую.
+            </p>
+          </article>
+
+          <div class="about-features">
+            <article class="feature-card card" data-reveal>
+              <span>01</span>
+              <h3>Тренировки по цели</h3>
+              <p>Снижение веса, набор мышечной массы, реабилитация, тонус и выносливость.</p>
+            </article>
+            <article class="feature-card card" data-reveal>
+              <span>02</span>
+              <h3>Премиальный сервис</h3>
+              <p>Раздевалки, душевые, зона восстановления, консультации и забота на каждом этапе.</p>
+            </article>
+            <article class="feature-card card" data-reveal>
+              <span>03</span>
+              <h3>Сильное комьюнити</h3>
+              <p>Мотивация, челленджи, клубные события и атмосфера, которая помогает не сдаваться.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Услуги клуба</span>
+          <h2>Форматы занятий под любой уровень подготовки и график.</h2>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card card" data-reveal>
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h4v4H4v-4Zm12 0h4v4h-4v-4ZM8 11h8v2H8v-2Zm-2-3 2-2 3 3h2l3-3 2 2-4 4H10L6 8Zm0 8 4 4h4l4-4-2-2-3 3h-2l-3-3-2 2Z"/></svg>
+            </div>
+            <h3>Тренажерный зал</h3>
+            <p>Премиальная линейка оборудования для силовых и кардио-нагрузок с зоной свободных весов.</p>
+            <a class="button button-tertiary" href="#booking">Подробнее</a>
+          </article>
+
+          <article class="service-card card" data-reveal>
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 7v5c0 5.25 3.4 10.74 8 12 4.6-1.26 8-6.75 8-12V7l-8-5Zm0 4.18 4 2.5v3.18c0 3.7-2.1 7.6-4 8.97-1.9-1.37-4-5.27-4-8.97V8.68l4-2.5Z"/></svg>
+            </div>
+            <h3>Персональные тренировки</h3>
+            <p>Индивидуальный план, контроль техники, замеры прогресса и точная адаптация нагрузки.</p>
+            <a class="button button-tertiary" href="#booking">Подробнее</a>
+          </article>
+
+          <article class="service-card card" data-reveal>
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v4H5V3Zm2 6h10l2 12H5L7 9Zm3 2-1 8h2l1-8h-2Zm4 0-1 8h2l1-8h-2Z"/></svg>
+            </div>
+            <h3>Групповые программы</h3>
+            <p>HIIT, functional, stretching, yoga, pilates и cycle в энергичной атмосфере команды.</p>
+            <a class="button button-tertiary" href="#schedule">Подробнее</a>
+          </article>
+
+          <article class="service-card card" data-reveal>
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a4 4 0 0 1 4 4c0 1.76-1.15 3.24-2.74 3.76L18 20h-2l-1.2-3h-5.6L8 20H6l4.74-9.24A4.01 4.01 0 0 1 8 7a4 4 0 0 1 4-4Zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"/></svg>
+            </div>
+            <h3>Диагностика и питание</h3>
+            <p>Состав тела, стартовая консультация, рекомендации по питанию и привычкам восстановления.</p>
+            <a class="button button-tertiary" href="#contacts">Связаться</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-trainers" id="trainers">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Тренеры</span>
+          <h2>Команда, которая умеет вдохновлять и доводить до результата.</h2>
+        </div>
+
+        <div class="trainer-grid">
+          <article class="trainer-card card" data-reveal>
+            <div class="trainer-photo">
+              <img class="trainer-artem-photo" src="assets/images/trainer-artem.jpg" alt="Тренер Артем Миронов в студийном спортивном портрете" loading="lazy">
+            </div>
+            <div class="trainer-info">
+              <span class="trainer-role">Head Coach</span>
+              <h3>Артем Миронов</h3>
+              <p>Силовая подготовка, body recomposition, функциональный тренинг.</p>
+              <ul>
+                <li>9 лет практики</li>
+                <li>Работа с новичками и спортсменами</li>
+              </ul>
+              <button
+                class="button button-secondary modal-trigger"
+                type="button"
+                data-modal-title="Артем Миронов"
+                data-modal-text="Специализируется на силовой трансформации, технике базовых упражнений и системной работе с прогрессией нагрузки."
+                data-modal-list="Силовая база|Набор массы и рельеф|Персональное сопровождение 1:1"
+              >
+                Профиль тренера
+              </button>
+            </div>
+          </article>
+
+          <article class="trainer-card card" data-reveal>
+            <div class="trainer-photo">
+              <img class="trainer-sabina-photo" src="assets/images/trainer-sabina.jpg" alt="Тренер Сабина Юсупова в спортивной форме" loading="lazy">
+            </div>
+            <div class="trainer-info">
+              <span class="trainer-role">Group Expert</span>
+              <h3>Сабина Юсупова</h3>
+              <p>HIIT, stretch mobility, женский фитнес и тонус без перегруза.</p>
+              <ul>
+                <li>Сертифицированный инструктор</li>
+                <li>Автор интенсивов для занятых людей</li>
+              </ul>
+              <button
+                class="button button-secondary modal-trigger"
+                type="button"
+                data-modal-title="Сабина Юсупова"
+                data-modal-text="Создает энергичные групповые тренировки с понятной техникой, высокой динамикой и бережной адаптацией под уровень участника."
+                data-modal-list="HIIT и интервалы|Женский фитнес|Stretch mobility"
+              >
+                Профиль тренера
+              </button>
+            </div>
+          </article>
+
+          <article class="trainer-card card" data-reveal>
+            <div class="trainer-photo">
+              <img class="trainer-daniil-photo" src="assets/images/trainer-daniil.jpg" alt="Тренер Даниил Ибрагимов в зале фитнес-клуба" loading="lazy">
+            </div>
+            <div class="trainer-info">
+              <span class="trainer-role">Mind & Body</span>
+              <h3>Даниил Ибрагимов</h3>
+              <p>Йога, осанка, восстановление, дыхательные практики и гибкость.</p>
+              <ul>
+                <li>Комплексный подход к здоровью</li>
+                <li>Программы для офисных сотрудников</li>
+              </ul>
+              <button
+                class="button button-secondary modal-trigger"
+                type="button"
+                data-modal-title="Даниил Ибрагимов"
+                data-modal-text="Помогает снять зажимы, улучшить осанку и восстановление, соединяя мобильность, дыхание и мягкую силовую работу."
+                data-modal-list="Йога и восстановление|Осанка и мобильность|Антистресс-программы"
+              >
+                Профиль тренера
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-gallery" id="gallery">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Галерея клуба</span>
+          <h2>Интерьер, энергия и спортивный ритм, который чувствуется с первого шага.</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="gallery-card gallery-large card" data-reveal>
+            <div class="gallery-visual">
+              <img class="gallery-power-photo" src="assets/images/gallery-power-zone.jpg" alt="Современная силовая зона и кардио-линия в фитнес-клубе" loading="lazy">
+            </div>
+            <div class="gallery-copy">
+              <span>Power Zone</span>
+              <h3>Силовая зона с характером</h3>
+              <p>Свободные веса, силовые рамы и пространство для серьезной работы над результатом.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card card" data-reveal>
+            <div class="gallery-visual">
+              <img class="gallery-cardio-photo" src="assets/images/gallery-cardio.jpg" alt="Светлый интерьер кардио-зоны современного фитнес-клуба" loading="lazy">
+            </div>
+            <div class="gallery-copy">
+              <span>Cardio Lab</span>
+              <h3>Кардио и выносливость</h3>
+            </div>
+          </article>
+
+          <article class="gallery-card card" data-reveal>
+            <div class="gallery-visual">
+              <img class="gallery-recovery-photo" src="assets/images/gallery-recovery.jpg" alt="Зона восстановления и wellness-уголок в клубе" loading="lazy">
+            </div>
+            <div class="gallery-copy">
+              <span>Recovery</span>
+              <h3>Зона восстановления</h3>
+            </div>
+          </article>
+
+          <article class="gallery-card gallery-wide card" data-reveal>
+            <div class="gallery-visual">
+              <img class="gallery-group-photo" src="assets/images/gallery-group-energy.jpg" alt="Персональная тренировка в функциональной зоне клуба" loading="lazy">
+            </div>
+            <div class="gallery-copy">
+              <span>Group Energy</span>
+              <h3>Пространство групповых программ</h3>
+              <p>Свет, ритм, музыка и динамика, которые превращают тренировку в полноценный опыт.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="plans">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Абонементы и цены</span>
+          <h2>Прозрачные тарифы для регулярных тренировок и быстрого старта.</h2>
+        </div>
+
+        <div class="plans-grid">
+          <article class="plan-card card" data-reveal>
+            <span class="plan-label">Start</span>
+            <h3>Пробный месяц</h3>
+            <p class="plan-price">490 000 <small>сум / месяц</small></p>
+            <ul class="plan-list">
+              <li>Безлимитный тренажерный зал</li>
+              <li>1 фитнес-диагностика</li>
+              <li>1 персональная вводная тренировка</li>
+            </ul>
+            <a class="button button-secondary" href="#booking">Записаться</a>
+          </article>
+
+          <article class="plan-card card featured" data-reveal>
+            <span class="plan-label">Popular</span>
+            <h3>Momentum 3 месяца</h3>
+            <p class="plan-price">1 290 000 <small>сум / 3 месяца</small></p>
+            <ul class="plan-list">
+              <li>Все зоны клуба без ограничений</li>
+              <li>Групповые тренировки включены</li>
+              <li>Замеры прогресса каждый месяц</li>
+              <li>Заморозка абонемента на 7 дней</li>
+            </ul>
+            <a class="button button-primary" href="#booking">Записаться</a>
+          </article>
+
+          <article class="plan-card card" data-reveal>
+            <span class="plan-label">Pro</span>
+            <h3>Elite 6 месяцев</h3>
+            <p class="plan-price">2 290 000 <small>сум / 6 месяцев</small></p>
+            <ul class="plan-list">
+              <li>Полный доступ 7 дней в неделю</li>
+              <li>2 персональные тренировки в подарок</li>
+              <li>Приоритетная запись на топ-классы</li>
+              <li>Персональная консультация по питанию</li>
+            </ul>
+            <a class="button button-secondary" href="#booking">Подробнее</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-schedule" id="schedule">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Расписание занятий</span>
+          <h2>Утренние, дневные и вечерние классы без хаоса в календаре.</h2>
+        </div>
+
+        <div class="schedule-wrap card" data-reveal>
+          <div class="schedule-meta">
+            <p>Актуальный пример расписания на неделю. Используйте быстрые фильтры, чтобы выбрать удобный временной слот.</p>
+            <a class="button button-tertiary" href="#booking">Записаться на занятие</a>
+          </div>
+
+          <div class="schedule-filters" role="tablist" aria-label="Фильтр расписания">
+            <button class="filter-chip active" type="button" data-filter="all">Все занятия</button>
+            <button class="filter-chip" type="button" data-filter="morning">Утро</button>
+            <button class="filter-chip" type="button" data-filter="day">День</button>
+            <button class="filter-chip" type="button" data-filter="evening">Вечер</button>
+          </div>
+
+          <div class="schedule-table-wrap">
+            <table class="schedule-table">
+              <thead>
+                <tr>
+                  <th>Время</th>
+                  <th>Пн</th>
+                  <th>Вт</th>
+                  <th>Ср</th>
+                  <th>Чт</th>
+                  <th>Пт</th>
+                  <th>Сб</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-slot="morning">
+                  <td>07:30</td>
+                  <td>Morning Mobility</td>
+                  <td>Cycle Start</td>
+                  <td>Morning Mobility</td>
+                  <td>Cycle Start</td>
+                  <td>Stretch Core</td>
+                  <td>Yoga Flow</td>
+                </tr>
+                <tr data-slot="morning">
+                  <td>10:00</td>
+                  <td>Functional</td>
+                  <td>TRX</td>
+                  <td>Body Pump</td>
+                  <td>TRX</td>
+                  <td>Functional</td>
+                  <td>HIIT Weekend</td>
+                </tr>
+                <tr data-slot="day">
+                  <td>13:00</td>
+                  <td>Personal Slots</td>
+                  <td>Personal Slots</td>
+                  <td>Personal Slots</td>
+                  <td>Personal Slots</td>
+                  <td>Personal Slots</td>
+                  <td>Open Gym</td>
+                </tr>
+                <tr data-slot="evening">
+                  <td>18:30</td>
+                  <td>HIIT Burn</td>
+                  <td>Power Legs</td>
+                  <td>Cycle Pro</td>
+                  <td>Bootcamp</td>
+                  <td>Power Core</td>
+                  <td>Stretch Reset</td>
+                </tr>
+                <tr data-slot="evening">
+                  <td>20:00</td>
+                  <td>Yoga Balance</td>
+                  <td>Cross Training</td>
+                  <td>Stretching</td>
+                  <td>Cross Training</td>
+                  <td>Dance Fit</td>
+                  <td>Recovery Session</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Отзывы клиентов</span>
+          <h2>Когда атмосфера и результат совпадают, люди остаются надолго.</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card card" data-reveal>
+            <div class="review-rating">★★★★★</div>
+            <p>
+              «Очень сильный уровень клуба: чисто, красиво, современно. За 3 месяца я вернула форму
+              и впервые получила удовольствие от регулярных тренировок».
+            </p>
+            <strong>Нигина, маркетолог</strong>
+          </article>
+
+          <article class="review-card card" data-reveal>
+            <div class="review-rating">★★★★★</div>
+            <p>
+              «Персональный тренер реально следит за прогрессом. Все объясняют спокойно и по делу,
+              без давления. Для меня это был главный фактор».
+            </p>
+            <strong>Алексей, предприниматель</strong>
+          </article>
+
+          <article class="review-card card" data-reveal>
+            <div class="review-rating">★★★★★</div>
+            <p>
+              «Групповые занятия просто заряжают. Сильный состав тренеров, классная музыка и
+              ощущение, что ты в месте с настоящим характером».
+            </p>
+            <strong>Мадина, дизайнер</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-faq" id="faq">
+      <div class="container faq-layout">
+        <div class="section-heading align-left" data-reveal>
+          <span class="eyebrow">FAQ</span>
+          <h2>Короткие ответы на вопросы, которые чаще всего задают перед первым визитом.</h2>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <article class="faq-item active">
+            <button class="faq-question" type="button" aria-expanded="true">
+              Нужна ли предварительная запись на пробную тренировку?
+            </button>
+            <div class="faq-answer">
+              <p>Да, предварительная запись помогает нам подобрать тренера, время и формат занятия под вашу цель и уровень подготовки.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              Можно ли начать тренировки без опыта?
+            </button>
+            <div class="faq-answer">
+              <p>Да. Для новичков мы проводим вводную консультацию, помогаем освоить технику и формируем безопасный стартовый план.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              Что входит в абонемент с групповыми занятиями?
+            </button>
+            <div class="faq-answer">
+              <p>Доступ к залу, посещение выбранных групповых классов, а также базовая поддержка по расписанию и навигации внутри клуба.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              Есть ли заморозка абонемента?
+            </button>
+            <div class="faq-answer">
+              <p>Да, на ряде тарифов предусмотрена заморозка. Точные условия уже указаны в карточках абонементов и могут уточняться менеджером.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contacts" id="contacts">
+      <div class="container contacts-layout">
+        <div class="contacts-info" data-reveal>
+          <div class="section-heading align-left">
+            <span class="eyebrow">Контакты</span>
+            <h2>Приезжайте на тренировку, экскурсию по клубу или бесплатную консультацию.</h2>
+          </div>
+
+          <div class="contact-cards">
+            <article class="contact-card card">
+              <h3>Адрес</h3>
+              <p>г. Нукус, центр города</p>
+            </article>
+            <article class="contact-card card">
+              <h3>Телефон</h3>
+              <p><a href="tel:+998901234567">+998 90 123 45 67</a></p>
+            </article>
+            <article class="contact-card card">
+              <h3>Email</h3>
+              <p><a href="mailto:hello@bukafit.uz">hello@bukafit.uz</a></p>
+            </article>
+            <article class="contact-card card">
+              <h3>Часы работы</h3>
+              <p>Пн–Вс: 06:00 — 23:00</p>
+            </article>
+          </div>
+
+          <div class="socials" aria-label="Социальные сети">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5Zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5Zm4.75-3a1.25 1.25 0 1 1-1.25 1.25 1.25 1.25 0 0 1 1.25-1.25Z"/></svg>
+            </a>
+            <a href="#" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21.4 4.6-3 14.12c-.23 1-.84 1.25-1.7.78l-4.7-3.46-2.27 2.18c-.25.25-.46.46-.94.46l.34-4.83 8.8-7.95c.38-.34-.08-.53-.59-.19l-10.88 6.85-4.68-1.46c-1.02-.32-1.04-1.02.22-1.52l18.28-7.05c.84-.31 1.57.2 1.12 2.07Z"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.87.25-1.46 1.5-1.46H17V5a24.2 24.2 0 0 0-2.62-.14C11.78 4.86 10 6.44 10 9.34V11H7v3h3v8h3.5Z"/></svg>
+            </a>
+          </div>
+
+          <a class="button button-secondary" href="#booking">Связаться</a>
+        </div>
+
+        <div class="contacts-map card" data-reveal>
+          <iframe
+            title="Карта расположения фитнес-клуба BukaFit"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=59.5700%2C42.4450%2C59.6300%2C42.4850&layer=mapnik&marker=42.4667%2C59.6000"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-booking" id="booking">
+      <div class="container booking-layout">
+        <div class="booking-copy" data-reveal>
+          <span class="eyebrow">Онлайн-запись</span>
+          <h2>Оставьте заявку, и мы подберем формат тренировок именно под вашу цель.</h2>
+          <p>
+            Запись на пробное занятие, консультацию с тренером или экскурсию по клубу. Ответим
+            быстро и поможем выбрать комфортный старт.
+          </p>
+          <div class="booking-note card">
+            <strong>Что дальше:</strong>
+            <p>После отправки формы с вами свяжется менеджер, уточнит удобное время и формат посещения.</p>
+          </div>
+        </div>
+
+        <div class="forms-stack" data-reveal>
+          <form class="form card" id="bookingForm" data-form-kind="booking">
+            <div class="form-heading">
+              <h3>Форма записи</h3>
+              <p>Запишитесь на тренировку за 1 минуту.</p>
+            </div>
+            <div class="form-grid">
+              <label>
+                <span>Ваше имя</span>
+                <input type="text" name="name" placeholder="Например, Алина" required>
+              </label>
+              <label>
+                <span>Телефон</span>
+                <input type="tel" name="phone" placeholder="+998 90 000 00 00" required>
+              </label>
+              <label>
+                <span>Цель</span>
+                <select name="goal" required>
+                  <option value="">Выберите цель</option>
+                  <option>Снижение веса</option>
+                  <option>Набор массы</option>
+                  <option>Поддержание формы</option>
+                  <option>Групповые занятия</option>
+                </select>
+              </label>
+              <label>
+                <span>Предпочтительное время</span>
+                <select name="time" required>
+                  <option value="">Выберите время</option>
+                  <option>Утро</option>
+                  <option>День</option>
+                  <option>Вечер</option>
+                </select>
+              </label>
+            </div>
+            <label>
+              <span>Комментарий</span>
+              <textarea name="message" rows="4" placeholder="Например, хочу пробную персональную тренировку"></textarea>
+            </label>
+            <button class="button button-primary button-full" type="submit">Записаться</button>
+          </form>
+
+          <form class="form card" id="contactForm" data-form-kind="contact">
+            <div class="form-heading">
+              <h3>Форма обратной связи</h3>
+              <p>Есть вопрос по клубу, тарифам или расписанию? Напишите нам.</p>
+            </div>
+            <div class="form-grid">
+              <label>
+                <span>Имя</span>
+                <input type="text" name="contact-name" placeholder="Ваше имя" required>
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="contact-email" placeholder="you@example.com" required>
+              </label>
+            </div>
+            <label>
+              <span>Сообщение</span>
+              <textarea name="contact-message" rows="4" placeholder="Напишите ваш вопрос" required></textarea>
+            </label>
+            <button class="button button-secondary button-full" type="submit">Отправить сообщение</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-layout">
+      <div>
+        <a class="brand brand-footer" href="#hero">
+          <span class="brand-mark">BF</span>
+          <span class="brand-text">
+            <strong>BukaFit</strong>
+            <small>fitness club</small>
+          </span>
+        </a>
+        <p>Современный фитнес-клуб с сильным стилем, экспертной командой и реальным фокусом на результат.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">О клубе</a>
+        <a href="#services">Услуги</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#plans">Цены</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacts">Контакты</a>
+        <a href="admin.html">Админ</a>
+      </div>
+
+      <a class="button button-primary" href="#booking">Записаться</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="infoModal" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" aria-label="Закрыть окно" data-modal-close>×</button>
+      <span class="eyebrow">Экспертный профиль</span>
+      <h3 id="modalTitle">BukaFit</h3>
+      <p id="modalText">Подробная информация появится здесь.</p>
+      <ul class="modal-list" id="modalList"></ul>
+      <div class="modal-actions">
+        <a class="button button-primary" href="#booking" data-modal-close>Записаться</a>
+        <button class="button button-secondary" type="button" data-modal-close">Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="emailjs-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
